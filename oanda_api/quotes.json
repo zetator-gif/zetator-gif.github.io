@@ -1,24 +1,24 @@
 {
   "XAUUSD": {
-    "price": 3603.61,
-    "previousClose": 3599.775,
-    "high": 3613.645,
+    "price": 3625.635,
+    "previousClose": 3599.675,
+    "high": 3626.435,
     "low": 3567.98
   },
   "BTCUSD": {
-    "price": 46853.52,
+    "price": 47124.9,
     "previousClose": 47046.84,
     "high": 47973.51171875,
     "low": 46163.80859375
   },
   "XBRUSD": {
-    "price": 88.68,
+    "price": 88.25,
     "previousClose": 90.02,
     "high": 91.4800033569336,
     "low": 87.91000366210938
   },
   "US30Y": {
-    "price": 5.43,
+    "price": 5.426,
     "previousClose": 5.364,
     "high": 5.436999797821045,
     "low": 5.401000022888184
